@@ -1,0 +1,115 @@
+# M457A · Routing
+
+Ward-Beck Systems M457A, 1975|8. Wiki page: [M457A on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M457A.html)
+
+| Folder | What is in it | Files |
+|---|---|---|
+| [SCHEMATICS/](SCHEMATICS/) | electrical drawings: schematics, functional diagrams, component layouts, wiring | 19 |
+| [MECHANICAL/](MECHANICAL/) | front panels, cover plates, metalwork, assemblies; the front panel as vectors | 8 |
+| [PINOUTS/](PINOUTS/) | the RTO-144 connector: connection sheets, connector layouts, rear views | 9 |
+| [MANUALS/](MANUALS/) | manuals, manual pages, price lists, brochures, documents | 135 |
+| [PHOTOS/](PHOTOS/) | photographs of the module | 0 |
+| [SOFTWARE/](SOFTWARE/) | program listings, firmware, the plugin | 0 |
+| [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 7 |
+| [OCR/](OCR/) | the note of every file: date, origin, title block, OCR text | 23 |
+
+## Mechanical
+
+_Mechanical drawings: front panels, cover plates, metalwork and hardware (-03- drawings), AutoCAD files, each with its `(EXTRACTED).svg` vectors; `<module> - front panel.svg` is the front panel as vectors._
+
+<table>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKRHNoeXRlWXFlZWM/view?resourcekey=0-FLVY0Rb10y9WRqEexsU-kA" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKRHNoeXRlWXFlZWM&resourcekey=0-FLVY0Rb10y9WRqEexsU-kA" width="240" alt="1975 - M457A - 457-04-006 - ENG KUVBET PRE-MIXER MASTER MODULE.jpg"></a><br><sub>1975|8 · 457-04-006 - ENG KUVBET PRE-MIXER MASTER MODULE · <a href="MECHANICAL/1975%20-%20M457A%20-%20457-04-006%20-%20ENG%20KUVBET%20PRE-MIXER%20MASTER%20MODULE%20(EXTRACTED).svg">vectors</a></sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKSGs2Tm4xb3dJSkk/view?resourcekey=0-tUF4FJMA0iY8Wf0ZXggLrQ" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKSGs2Tm4xb3dJSkk&resourcekey=0-tUF4FJMA0iY8Wf0ZXggLrQ" width="240" alt="1975 - M457A - 461-03-015 - DUAL BOOSTER AMPLIFIER.jpg"></a><br><sub>1975|8 · 461-03-015 - DUAL BOOSTER AMPLIFIER · <a href="MECHANICAL/1975%20-%20M457A%20-%20461-03-015%20-%20DUAL%20BOOSTER%20AMPLIFIER%20(EXTRACTED).svg">vectors</a></sub></td></tr>
+</table>
+
+## Schematics
+
+_Electrical drawings: schematics (-02-), functional diagrams (-01-), component layouts (-06-), wiring (-09-), PCB files (.pcb .dsn), and beside each scan its `(EXTRACTED).svg`: the vectors traced from it._
+
+<table>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKQjU1b0tKN1hDWjA/view?resourcekey=0-kYCJeFzs7dbWY32G-0kxbg" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKQjU1b0tKN1hDWjA&resourcekey=0-kYCJeFzs7dbWY32G-0kxbg" width="240" alt="1975 - M457A - 457-01-002 - PRE- MIXER MASTER MODULE.jpg"></a><br><sub>1975|8 · 457-01-002 - PRE- MIXER MASTER MODULE · <a href="SCHEMATICS/1975%20-%20M457A%20-%20457-01-002%20-%20PRE-%20MIXER%20MASTER%20MODULE%20(EXTRACTED).svg">vectors</a></sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKNnJnZDZNT09mbkU/view?resourcekey=0-OBz924TkemovHkLWKm43NQ" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKNnJnZDZNT09mbkU&resourcekey=0-OBz924TkemovHkLWKm43NQ" width="240" alt="1975 - M457A - 457-02-002 - NOIES RIO USE.jpg"></a><br><sub>1975|8 · 457-02-002 - NOIES RIO USE · <a href="SCHEMATICS/1975%20-%20M457A%20-%20457-02-002%20-%20NOIES%20RIO%20USE%20(EXTRACTED).svg">vectors</a></sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKOHE3NHZlT2JpNjQ/view?resourcekey=0-hFMDYwxA0MhU59WZYrRRPQ" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKOHE3NHZlT2JpNjQ&resourcekey=0-hFMDYwxA0MhU59WZYrRRPQ" width="240" alt="1975 - M457A - 5-101-02-003 - DUAL BOOSTER AMPLIFIER.jpg"></a><br><sub>1975|8 · 5-101-02-003 - DUAL BOOSTER AMPLIFIER · <a href="SCHEMATICS/1975%20-%20M457A%20-%205-101-02-003%20-%20DUAL%20BOOSTER%20AMPLIFIER%20(EXTRACTED).svg">vectors</a></sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKSVZvbXVEMENXM3M/view?resourcekey=0-Ciu3kUvG5C_St46m5PLVSg" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKSVZvbXVEMENXM3M&resourcekey=0-Ciu3kUvG5C_St46m5PLVSg" width="240" alt="1975 - M457A - 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT.jpg"></a><br><sub>1975|8 · 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT · <a href="SCHEMATICS/1975%20-%20M457A%20-%205-106-06-002%20-%20PRE-MIXER%20MASTER%20MODUE%20ECALE%20LAYOUT%20(EXTRACTED).svg">vectors</a></sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/17XXLfXemOhF7hAP6ljXSxFvQhl6VXv9q/view" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=17XXLfXemOhF7hAP6ljXSxFvQhl6VXv9q" width="240" alt="1975 - M457A - DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC.png"></a><br><sub>1975|8 · DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC</sub></td></tr>
+</table>
+
+## Pinouts
+
+_Pinouts: the RTO-144 edge connector (connection sheets, connector layouts and rear views, strapping), and the pinout / connections drawings made from them. The module root `RTO.json` lists every contact._
+
+<table>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKU1cxejQ2bFdNTE0/view?resourcekey=0-k3KAICzqekA6BhLr6f1Ipw" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKU1cxejQ2bFdNTE0&resourcekey=0-k3KAICzqekA6BhLr6f1Ipw" width="240" alt="1975 - M457A - 457-04-004 - PRE-MIXER MASTER MODULE CONNECTOR REAR VIEW CALE.jpg"></a><br><sub>1975|8 · 457-04-004 - PRE-MIXER MASTER MODULE CONNECTOR REAR VIEW CALE · <a href="PINOUTS/1975%20-%20M457A%20-%20457-04-004%20-%20PRE-MIXER%20MASTER%20MODULE%20CONNECTOR%20REAR%20VIEW%20CALE%20(EXTRACTED).svg">vectors</a></sub></td></tr>
+</table>
+
+Not on Google Drive yet: `M457A - RTO-144 Connections.pdf`
+
+## RTO-144 pinout
+
+22 contacts. Every contact, with where it was read: [`RTO.json`](RTO.json).
+
+| Pin | Signal | Kind | Pair | Confidence |
+|---|---|---|---|---|
+| 1 | IC | nc |  | medium |
+| 2 | EXT B IN | in |  | medium |
+| 3 | IC | nc |  | medium |
+| 5 | IC | nc |  | medium |
+| 6 | B MIX IN | in |  | medium |
+| 7 | NC | nc |  | medium |
+| 9 | NC | nc |  | medium |
+| 10 | IC | nc |  | medium |
+| 11 | IC | nc |  | medium |
+| 12 | IC | nc |  | medium |
+| 13 | NC | nc |  | medium |
+| 14 | NC | nc |  | medium |
+| 15 | NC | nc |  | medium |
+| 16 | MIX B OUT | out |  | medium |
+| 17 | MIX A OUT | out |  | medium |
+| 18 | NC | nc |  | medium |
+| 19 | 25V | other |  | medium |
+| 20 | COM | ground |  | medium |
+| 21 | +25V | power |  | medium |
+| 22 | CHASSIS | ground |  | medium |
+| A | IC | nc |  | medium |
+| C | IC | nc |  | medium |
+| E | IC | nc |  | medium |
+| F | B MIX IN | in |  | medium |
+| H | NC | nc |  | medium |
+| J | A MIX IN | in |  | medium |
+| K | NC | nc |  | medium |
+| L | IC | nc |  | medium |
+| M | IC | nc |  | medium |
+| N | IC | nc |  | medium |
+| P | NC | nc |  | medium |
+| R | NC | nc |  | medium |
+| S | NC | nc |  | medium |
+| T | MIX B OUT | out |  | medium |
+| U | MIX A OUT | out |  | medium |
+| V | NC | nc |  | medium |
+| W | NC | nc |  | medium |
+| X | NC | nc |  | medium |
+| Y | NC | nc |  | medium |
+| Z | NC | nc |  | medium |
+
+## Manuals and documents
+
+_Manuals and manual pages, price lists, RTO-144 connection sheets, brochures, ads and other document scans._
+
+<table>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKV1BpMGJVZ2sxOEE/view?resourcekey=0-Egsie09c15ONMoEUp5BVAA" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKV1BpMGJVZ2sxOEE&resourcekey=0-Egsie09c15ONMoEUp5BVAA" width="240" alt="1975 - M457A - P001 - Title Page.jpg"></a><br><sub>1975|8 · P001 - Title Page</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKbl9pU0FkYy1NR2c/view?resourcekey=0-o6OXA_ApnHVDpX0cOTCmOQ" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKbl9pU0FkYy1NR2c&resourcekey=0-o6OXA_ApnHVDpX0cOTCmOQ" width="240" alt="1975 - M457A - P003 - 1-1.jpg"></a><br><sub>1975|8 · P003 - 1-1</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKakVvQkFkYWNFZlU/view?resourcekey=0-wyHuvt95PIuXiHdrTdHu_w" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKakVvQkFkYWNFZlU&resourcekey=0-wyHuvt95PIuXiHdrTdHu_w" width="240" alt="1975 - M457A - P004 - 2-1.jpg"></a><br><sub>1975|8 · P004 - 2-1</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKZmpvc3BDYlFnVlE/view?resourcekey=0-fw33fx5uH4JkGQUWwBPomw" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKZmpvc3BDYlFnVlE&resourcekey=0-fw33fx5uH4JkGQUWwBPomw" width="240" alt="1975 - M457A - P005 - 3-1.jpg"></a><br><sub>1975|8 · P005 - 3-1</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKMWFMcUlLVy1XUVU/view?resourcekey=0-pcsGYDoRTczpGJfdVJfcfA" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKMWFMcUlLVy1XUVU&resourcekey=0-pcsGYDoRTczpGJfdVJfcfA" width="240" alt="1975 - M457A - P006 - 3-2.jpg"></a><br><sub>1975|8 · P006 - 3-2</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKdUZrUEtEeVZWQnM/view?resourcekey=0-l4ChIzwMLQaEEZnoND4nDA" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKdUZrUEtEeVZWQnM&resourcekey=0-l4ChIzwMLQaEEZnoND4nDA" width="240" alt="1975 - M457A - P007 - 3-3.jpg"></a><br><sub>1975|8 · P007 - 3-3</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKdkxoZUZieDZoVEU/view?resourcekey=0-FQ15RYN4tCZkfrVWZijhUQ" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKdkxoZUZieDZoVEU&resourcekey=0-FQ15RYN4tCZkfrVWZijhUQ" width="240" alt="1975 - M457A - P008 - 5-101.jpg"></a><br><sub>1975|8 · P008 - 5-101</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKb1lVQW5JaElieE0/view?resourcekey=0-_u2ECRV_zsuBvK7cgE5iNQ" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKb1lVQW5JaElieE0&resourcekey=0-_u2ECRV_zsuBvK7cgE5iNQ" width="240" alt="1975 - M457A - P009 - 5-101-1-1.jpg"></a><br><sub>1975|8 · P009 - 5-101-1-1</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKTVhwdEhEdC1MRUk/view?resourcekey=0-15iEjaP__F-fxb3lCsRWnA" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKTVhwdEhEdC1MRUk&resourcekey=0-15iEjaP__F-fxb3lCsRWnA" width="240" alt="1975 - M457A - P010 - 5-101-1-2.jpg"></a><br><sub>1975|8 · P010 - 5-101-1-2</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKaENVTUJUNzJ6eUU/view?resourcekey=0-40WGjjRbWVzG2NuJ6gQZtw" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKaENVTUJUNzJ6eUU&resourcekey=0-40WGjjRbWVzG2NuJ6gQZtw" width="240" alt="1975 - M457A - P011 - 5-101B-2-1.jpg"></a><br><sub>1975|8 · P011 - 5-101B-2-1</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKbWY5MzZqRDVRMnc/view?resourcekey=0-oJ4Fl2MAKa8edT7Gox4jIw" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKbWY5MzZqRDVRMnc&resourcekey=0-oJ4Fl2MAKa8edT7Gox4jIw" width="240" alt="1975 - M457A - P012 - 5-101B-2-2.jpg"></a><br><sub>1975|8 · P012 - 5-101B-2-2</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKa0FIS3FzYjlIUDQ/view?resourcekey=0-W-Bze1f_yRLd1uEkz9Hshg" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKa0FIS3FzYjlIUDQ&resourcekey=0-W-Bze1f_yRLd1uEkz9Hshg" width="240" alt="1975 - M457A - P013 - 5-101B-2-3.jpg"></a><br><sub>1975|8 · P013 - 5-101B-2-3</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKemlIM1c0bk1kNWM/view?resourcekey=0-wOPpJ21S0zyv5OV72SZLKA" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKemlIM1c0bk1kNWM&resourcekey=0-wOPpJ21S0zyv5OV72SZLKA" width="240" alt="1975 - M457A - Pre Mixer Master Module.pdf"></a><br><sub>1975|8 · Pre Mixer Master Module</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKZjdxV1pJTjIzZTQ/view?resourcekey=0-n_hy25kwjLnivphbC4tn-Q" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKZjdxV1pJTjIzZTQ&resourcekey=0-n_hy25kwjLnivphbC4tn-Q" width="240" alt="1977 - M457A - P002.jpg"></a><br><sub>1977|10 · P002</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKdWJNQ2J0aHVDdlU/view?resourcekey=0-BTxDEvCTG2UBAshAIYHxoA" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKdWJNQ2J0aHVDdlU&resourcekey=0-BTxDEvCTG2UBAshAIYHxoA" width="240" alt="1977 - M457A - Pre Mixer Master Module.pdf"></a><br><sub>1977|10 · Pre Mixer Master Module</sub></td></tr>
+</table>
+
+## KiCad
+
+_KiCad: a schematic (`.kicad_sch`) traced from each electrical drawing, the module symbol (`.kicad_sym`) and its PCB projects. Traced schematics are the line work only: redraw with symbols over them._
+
+- [1975 - M457A - 457-01-002 - PRE- MIXER MASTER MODULE.kicad_sch](KICAD/1975%20-%20M457A%20-%20457-01-002%20-%20PRE-%20MIXER%20MASTER%20MODULE.kicad_sch)
+- [1975 - M457A - 457-02-002 - NOIES RIO USE.kicad_sch](KICAD/1975%20-%20M457A%20-%20457-02-002%20-%20NOIES%20RIO%20USE.kicad_sch)
+- [1975 - M457A - 5-101-02-003 - DUAL BOOSTER AMPLIFIER.kicad_sch](KICAD/1975%20-%20M457A%20-%205-101-02-003%20-%20DUAL%20BOOSTER%20AMPLIFIER.kicad_sch)
+- [1975 - M457A - Pre Mixer Master Module p16.kicad_sch](KICAD/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p16.kicad_sch)
+- [1975 - M457A - Pre Mixer Master Module p19.kicad_sch](KICAD/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p19.kicad_sch)
+- [1977 - M457A - Pre Mixer Master Module p19.kicad_sch](KICAD/1977%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p19.kicad_sch)
+- [M457A.kicad_sym](KICAD/M457A.kicad_sym)
+
+---
+Archive: Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
