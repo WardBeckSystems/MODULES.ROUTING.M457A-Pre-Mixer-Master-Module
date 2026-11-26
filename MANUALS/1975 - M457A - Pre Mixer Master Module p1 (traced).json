@@ -1,0 +1,46 @@
+{
+ "drawing": "Modules/ROUTING/M457A/MANUALS/1975 - M457A - Pre Mixer Master Module.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/4bbfc8a59885976b-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1558, 2000],
+  "mm": [336.4, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "20"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 311.5, 424.2],
+ "outlines": {
+  "line": {"rings": 27, "straight": {"n": 436, "mm": 3181.0}, "curved": {"n": 47, "mm": 73.6}},
+  "text": {"rings": 163, "straight": {"n": 2027, "mm": 2637.1}, "curved": {"n": 454, "mm": 736.8}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 14,
+  "lines": [
+   {"mm": [122.8, 407.8, 288.7, 418.2], "text": "WAAD-BECK SYSTEMS LTD_"},
+   {"mm": [52.9, 399.2, 287.4, 413.1], "text": "WES 841 PROGRESS AVENUE, SCARBOROUGH; ONTARIO M1H 2x4"},
+   {"mm": [121.3, 396.0, 172.1, 402.9], "text": "TELEX: 0B-23489"},
+   {"mm": [211.2, 397.0, 287.1, 402.6], "text": "TELEPHONE; 416/438-8550"},
+   {"mm": [131.7, 235.3, 193.7, 248.8], "text": "M457A"},
+   {"mm": [113.3, 224.5, 216.3, 232.7], "text": "PRE-MIXER MASTER MODULE"},
+   {"mm": [79.7, 6.3, 255.4, 11.8], "text": "DESIGN AND MANUFACTURE OF PAOFESSIONAL AUDIO EOUIPMENT"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 336 × 432 mm, 1558 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–312 mm across, 0–424 mm up",
+  "- **Outlines:** line 27 rings, 436 straight (3,181 mm) / 47 curved (73.6 mm); text 163 rings, 2,027 straight (2,637 mm) / 454 curved (737 mm)",
+  "- **Words (OCR):** 14 in 7 lines: WAAD-BECK SYSTEMS LTD_ · WES 841 PROGRESS AVENUE, SCARBOROUGH; ONTARIO M1H 2x4 · TELEX: 0B-23489 · TELEPHONE; 416/438-8550 · M457A · PRE-MIXER MASTER MODULE · DESIGN AND MANUFACTURE OF PAOFESSIONAL AUDIO EOUIPMENT"
+ ]
+}

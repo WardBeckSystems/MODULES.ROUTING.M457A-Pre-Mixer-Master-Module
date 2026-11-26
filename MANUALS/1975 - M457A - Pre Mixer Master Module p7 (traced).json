@@ -1,0 +1,67 @@
+{
+ "drawing": "Modules/ROUTING/M457A/MANUALS/1975 - M457A - Pre Mixer Master Module.pdf",
+ "page": 7,
+ "version": 1,
+ "trace": "_traces/4bbfc8a59885976b-p7.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1558, 2000],
+  "mm": [336.4, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "7", "pages": "20"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.4, 12.5, 303.1, 424.0],
+ "outlines": {
+  "line": {"rings": 36, "straight": {"n": 893, "mm": 3734.5}, "curved": {"n": 101, "mm": 154.3}},
+  "text": {"rings": 248, "straight": {"n": 2196, "mm": 2622.8}, "curved": {"n": 589, "mm": 918.9}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 36,
+  "lines": [
+   {"mm": [24.8, 407.0, 139.7, 414.6], "text": "WARD-BECK Bybtemb LTD"},
+   {"mm": [147.9, 364.4, 187.2, 371.4], "text": "PARTS LisT"},
+   {"mm": [109.0, 350.8, 198.0, 358.0], "text": "M457A PRE-MIXER MASTER"},
+   {"mm": [200.8, 349.8, 226.7, 357.9], "text": "MODULE"},
+   {"mm": [105.8, 337.2, 161.9, 344.7], "text": "CONTROL KNOBS,"},
+   {"mm": [165.6, 337.9, 198.2, 344.4], "text": "CAPS AND"},
+   {"mm": [201.2, 337.2, 230.4, 344.7], "text": "BUIIONS"},
+   {"mm": [43.2, 311.3, 72.8, 318.3], "text": "USED ON"},
+   {"mm": [84.2, 311.3, 127.8, 318.3], "text": "DESCRIPTION"},
+   {"mm": [190.0, 312.0, 204.0, 318.5], "text": "MFG"},
+   {"mm": [230.4, 311.3, 244.4, 318.3], "text": "MFG"},
+   {"mm": [246.6, 312.0, 264.3, 318.5], "text": "PART"},
+   {"mm": [267.1, 310.9, 293.0, 318.6], "text": "NUMBER"},
+   {"mm": [43.6, 298.4, 52.9, 304.9], "text": "R9"},
+   {"mm": [84.0, 297.7, 101.0, 305.2], "text": "Knob"},
+   {"mm": [116.2, 297.7, 139.7, 305.9], "text": "(Black"},
+   {"mm": [189.3, 298.4, 206.0, 304.9], "text": "Elma"},
+   {"mm": [229.7, 298.4, 255.0, 304.9], "text": "021-352"},
+   {"mm": [43.2, 291.9, 56.1, 298.4], "text": "R1o"},
+   {"mm": [83.6, 290.6, 97.8, 298.5], "text": "Cap"},
+   {"mm": [119.6, 291.0, 142.5, 298.9], "text": "Black)"},
+   {"mm": [229.7, 291.9, 255.0, 298.4], "text": "040-302"},
+   {"mm": [43.2, 278.5, 56.6, 285.0], "text": "Sw9"},
+   {"mm": [84.0, 274.2, 106.4, 282.1], "text": "Button"},
+   {"mm": [131.7, 274.6, 154.4, 281.6], "text": "White)"},
+   {"mm": [189.1, 274.2, 252.4, 282.3], "text": "Schadow FM-Wh"},
+   {"mm": [43.2, 272.0, 59.8, 278.5], "text": "Sw1o"},
+   {"mm": [161.3, 11.2, 173.6, 17.7], "text": "3-3"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 336 × 432 mm, 1558 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 2–303 mm across, 12–424 mm up",
+  "- **Outlines:** line 36 rings, 893 straight (3,734 mm) / 101 curved (154 mm); text 248 rings, 2,196 straight (2,623 mm) / 589 curved (919 mm)",
+  "- **Words (OCR):** 36 in 28 lines: WARD-BECK Bybtemb LTD · PARTS LisT · M457A PRE-MIXER MASTER · MODULE · CONTROL KNOBS, · CAPS AND · BUIIONS · USED ON · DESCRIPTION · MFG · MFG · PART"
+ ]
+}

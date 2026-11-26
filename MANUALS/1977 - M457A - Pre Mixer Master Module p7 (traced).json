@@ -1,0 +1,62 @@
+{
+ "drawing": "Modules/ROUTING/M457A/MANUALS/1977 - M457A - Pre Mixer Master Module.pdf",
+ "page": 7,
+ "version": 1,
+ "trace": "_traces/ff33367f5bf73de8-p7.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1558, 2000],
+  "mm": [336.4, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "7", "pages": "20"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.4, 12.5, 311.5, 424.0],
+ "outlines": {
+  "line": {"rings": 196, "straight": {"n": 2475, "mm": 5501.4}, "curved": {"n": 494, "mm": 803.8}},
+  "text": {"rings": 180, "straight": {"n": 1249, "mm": 1408.9}, "curved": {"n": 285, "mm": 454.9}}
+ },
+ "circles": [
+  {"c": [121.2, 314.7], "r": 2.2, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [65.7, 314.7], "r": 2.2, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [100.1, 277.5], "r": 1.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [210.9, 277.5], "r": 1.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [],
+ "text": {
+  "words": 29,
+  "lines": [
+   {"mm": [111.0, 350.6, 170.3, 355.9], "text": "\"1457\" PRE. tUX ER"},
+   {"mm": [174.0, 350.4, 227.1, 356.2], "text": "\"~AS ER MODULE"},
+   {"mm": [107.5, 337.7, 230.8, 342.7], "text": "CONT ROL IUotODS. CAPS AND BUT TONS"},
+   {"mm": [44.9, 298.2, 52.5, 304.6], "text": "ns"},
+   {"mm": [85.9, 298.4, 99.7, 303.7], "text": "Knob"},
+   {"mm": [231.4, 297.9, 254.3, 303.5], "text": "02 1_352"},
+   {"mm": [45.1, 291.0, 58.5, 298.9], "text": "noo"},
+   {"mm": [85.7, 291.7, 95.9, 296.7], "text": "C.,p"},
+   {"mm": [126.1, 291.7, 139.7, 296.7], "text": "hIC;k"},
+   {"mm": [231.4, 291.2, 255.0, 296.8], "text": "040_302"},
+   {"mm": [44.9, 278.5, 54.8, 284.0], "text": "SW,"},
+   {"mm": [130.8, 275.3, 140.8, 280.1], "text": "(Wh"},
+   {"mm": [45.1, 272.0, 59.6, 276.8], "text": "SW10"},
+   {"mm": [279.6, 65.2, 300.5, 74.3], "text": "ps"},
+   {"mm": [267.9, 53.8, 290.0, 65.3], "text": "BS"},
+   {"mm": [245.5, 31.3, 264.0, 38.5], "text": "tp"},
+   {"mm": [238.4, 24.0, 259.3, 31.2], "text": "ht"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 336 × 432 mm, 1558 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 2–312 mm across, 12–424 mm up",
+  "- **Outlines:** line 196 rings, 2,475 straight (5,501 mm) / 494 curved (804 mm); text 180 rings, 1,249 straight (1,409 mm) / 285 curved (455 mm)",
+  "- **Circles and arcs:** 4 circles, 0 arcs; largest r 2.2 @ (121.2, 314.7), r 2.2 @ (65.7, 314.7), r 1.7 @ (100.1, 277.5), r 1.7 @ (210.9, 277.5)",
+  "- **Words (OCR):** 29 in 17 lines: \"1457\" PRE. tUX ER · \"~AS ER MODULE · CONT ROL IUotODS. CAPS AND BUT TONS · ns · Knob · 02 1_352 · noo · C.,p · hIC;k · 040_302 · SW, · (Wh"
+ ]
+}

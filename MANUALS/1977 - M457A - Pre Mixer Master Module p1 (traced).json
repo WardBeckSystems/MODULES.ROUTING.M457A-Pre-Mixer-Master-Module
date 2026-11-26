@@ -1,0 +1,54 @@
+{
+ "drawing": "Modules/ROUTING/M457A/MANUALS/1977 - M457A - Pre Mixer Master Module.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/ff33367f5bf73de8-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1558, 2000],
+  "mm": [336.4, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "20"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 311.4, 424.2],
+ "outlines": {
+  "line": {"rings": 99, "straight": {"n": 1416, "mm": 4412.5}, "curved": {"n": 276, "mm": 425.0}},
+  "text": {"rings": 58, "straight": {"n": 592, "mm": 916.6}, "curved": {"n": 116, "mm": 181.7}},
+  "tb": {"rings": 36, "straight": {"n": 457, "mm": 560.7}, "curved": {"n": 92, "mm": 150.9}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 23,
+  "lines": [
+   {"mm": [47.1, 397.3, 165.2, 413.8], "text": "[W'ElS) 841 \"\"\"OGII\"I!'68"},
+   {"mm": [123.9, 408.1, 287.4, 415.5], "text": "WARD -BECK SYSTEMS LTD"},
+   {"mm": [167.3, 401.8, 196.3, 406.1], "text": "_1'>.VI':'."},
+   {"mm": [257.1, 401.8, 288.0, 406.1], "text": "OMlH ~lC4"},
+   {"mm": [123.5, 396.0, 172.3, 400.3], "text": "Tla-EK :0lI-1l34IlB"},
+   {"mm": [248.9, 395.7, 288.4, 400.5], "text": "\"'IlI\"'3e-t1!RlO"},
+   {"mm": [132.6, 234.7, 194.3, 245.7], "text": "M457A"},
+   {"mm": [115.1, 224.8, 215.9, 230.7], "text": "PAE-MIXER MAST ER MODU LE"},
+   {"mm": [279.6, 65.2, 300.5, 74.3], "text": "ps"},
+   {"mm": [267.9, 53.8, 290.0, 65.3], "text": "BS"},
+   {"mm": [245.5, 31.3, 264.0, 38.5], "text": "tp"},
+   {"mm": [238.4, 24.0, 259.3, 31.2], "text": "ht"}
+  ]
+ },
+ "title_block": {"mm": [117.1, 399.3, 268.2, 424.1], "from": "title-block words (training set)", "text": ["WARD -BECK SYSTEMS LTD", "_1'>.VI':'."]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 336 × 432 mm, 1558 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–311 mm across, 0–424 mm up",
+  "- **Outlines:** line 99 rings, 1,416 straight (4,412 mm) / 276 curved (425 mm); text 58 rings, 592 straight (917 mm) / 116 curved (182 mm); tb 36 rings, 457 straight (561 mm) / 92 curved (151 mm)",
+  "- **Words (OCR):** 23 in 12 lines: [W'ElS) 841 \"\"\"OGII\"I!'68 · WARD -BECK SYSTEMS LTD · _1'>.VI':'. · OMlH ~lC4 · Tla-EK :0lI-1l34IlB · \"'IlI\"'3e-t1!RlO · M457A · PAE-MIXER MAST ER MODU LE · ps · BS · tp · ht",
+  "- **Title block:** (117, 399)–(268, 424) mm: WARD -BECK SYSTEMS LTD · _1'>.VI':'."
+ ]
+}

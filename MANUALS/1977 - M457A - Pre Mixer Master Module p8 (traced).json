@@ -1,0 +1,49 @@
+{
+ "drawing": "Modules/ROUTING/M457A/MANUALS/1977 - M457A - Pre Mixer Master Module.pdf",
+ "page": 8,
+ "version": 1,
+ "trace": "_traces/ff33367f5bf73de8-p8.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1558, 2000],
+  "mm": [336.4, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "8", "pages": "20"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 311.8, 424.0],
+ "outlines": {
+  "line": {"rings": 84, "straight": {"n": 906, "mm": 3778.8}, "curved": {"n": 135, "mm": 212.9}},
+  "text": {"rings": 31, "straight": {"n": 236, "mm": 304.4}, "curved": {"n": 66, "mm": 105.1}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [60.2, 408.9, 65.6, 413.4], "w": 5.4, "h": 4.5, "from": "ring"},
+  {"mm": [107.3, 408.7, 112.1, 413.4], "w": 4.7, "h": 4.7, "from": "ring"}
+ ],
+ "text": {
+  "words": 7,
+  "lines": [
+   {"mm": [125.0, 279.8, 140.3, 285.8], "text": "5·10"},
+   {"mm": [148.8, 279.8, 212.2, 286.0], "text": "AMPLIfiER SERIES"},
+   {"mm": [279.6, 65.2, 300.5, 74.3], "text": "ps"},
+   {"mm": [267.9, 53.8, 290.0, 65.3], "text": "BS"},
+   {"mm": [245.5, 31.3, 264.0, 38.5], "text": "tp"},
+   {"mm": [238.4, 24.0, 259.3, 31.2], "text": "ht"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 336 × 432 mm, 1558 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–312 mm across, 0–424 mm up",
+  "- **Outlines:** line 84 rings, 906 straight (3,779 mm) / 135 curved (213 mm); text 31 rings, 236 straight (304 mm) / 66 curved (105 mm)",
+  "- **Closed boxes:** 2",
+  "- **Words (OCR):** 7 in 6 lines: 5·10 · AMPLIfiER SERIES · ps · BS · tp · ht"
+ ]
+}
