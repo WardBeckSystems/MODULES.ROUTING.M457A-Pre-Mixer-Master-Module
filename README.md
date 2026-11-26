@@ -4,13 +4,13 @@ Ward-Beck Systems M457A, 1975|8. Wiki page: [M457A on WBSps.ca](https://wardbeck
 
 | Folder | What is in it | Files |
 |---|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | electrical drawings: schematics, functional diagrams, component layouts, wiring | 19 |
-| [MECHANICAL/](MECHANICAL/) | front panels, cover plates, metalwork, assemblies; the front panel as vectors | 8 |
-| [PINOUTS/](PINOUTS/) | the RTO-144 connector: connection sheets, connector layouts, rear views | 9 |
-| [MANUALS/](MANUALS/) | manuals, manual pages, price lists, brochures, documents | 135 |
-| [PHOTOS/](PHOTOS/) | photographs of the module | 0 |
-| [SOFTWARE/](SOFTWARE/) | program listings, firmware, the plugin | 0 |
-| [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 7 |
+| [SCHEMATICS/](SCHEMATICS/) | electrical drawings: schematics, functional diagrams, component layouts, wiring | 21 |
+| [MECHANICAL/](MECHANICAL/) | front panels, cover plates, metalwork, assemblies; the front panel as vectors | 10 |
+| [PINOUTS/](PINOUTS/) | the RTO-144 connector: connection sheets, connector layouts, rear views | 10 |
+| [MANUALS/](MANUALS/) | manuals, manual pages, price lists, brochures, documents | 136 |
+| [PHOTOS/](PHOTOS/) | photographs of the module | 1 |
+| [SOFTWARE/](SOFTWARE/) | program listings, firmware, the plugin | 1 |
+| [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 9 |
 | [OCR/](OCR/) | the note of every file: date, origin, title block, OCR text | 23 |
 
 ## Mechanical
@@ -27,7 +27,7 @@ _Electrical drawings: schematics (-02-), functional diagrams (-01-), component l
 
 <table>
 <tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKQjU1b0tKN1hDWjA/view?resourcekey=0-kYCJeFzs7dbWY32G-0kxbg" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKQjU1b0tKN1hDWjA&resourcekey=0-kYCJeFzs7dbWY32G-0kxbg" width="240" alt="1975 - M457A - 457-01-002 - PRE- MIXER MASTER MODULE.jpg"></a><br><sub>1975|8 · 457-01-002 - PRE- MIXER MASTER MODULE · <a href="SCHEMATICS/1975%20-%20M457A%20-%20457-01-002%20-%20PRE-%20MIXER%20MASTER%20MODULE%20(EXTRACTED).svg">vectors</a></sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKNnJnZDZNT09mbkU/view?resourcekey=0-OBz924TkemovHkLWKm43NQ" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKNnJnZDZNT09mbkU&resourcekey=0-OBz924TkemovHkLWKm43NQ" width="240" alt="1975 - M457A - 457-02-002 - NOIES RIO USE.jpg"></a><br><sub>1975|8 · 457-02-002 - NOIES RIO USE · <a href="SCHEMATICS/1975%20-%20M457A%20-%20457-02-002%20-%20NOIES%20RIO%20USE%20(EXTRACTED).svg">vectors</a></sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKOHE3NHZlT2JpNjQ/view?resourcekey=0-hFMDYwxA0MhU59WZYrRRPQ" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKOHE3NHZlT2JpNjQ&resourcekey=0-hFMDYwxA0MhU59WZYrRRPQ" width="240" alt="1975 - M457A - 5-101-02-003 - DUAL BOOSTER AMPLIFIER.jpg"></a><br><sub>1975|8 · 5-101-02-003 - DUAL BOOSTER AMPLIFIER · <a href="SCHEMATICS/1975%20-%20M457A%20-%205-101-02-003%20-%20DUAL%20BOOSTER%20AMPLIFIER%20(EXTRACTED).svg">vectors</a></sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKSVZvbXVEMENXM3M/view?resourcekey=0-Ciu3kUvG5C_St46m5PLVSg" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKSVZvbXVEMENXM3M&resourcekey=0-Ciu3kUvG5C_St46m5PLVSg" width="240" alt="1975 - M457A - 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT.jpg"></a><br><sub>1975|8 · 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT · <a href="SCHEMATICS/1975%20-%20M457A%20-%205-106-06-002%20-%20PRE-MIXER%20MASTER%20MODUE%20ECALE%20LAYOUT%20(EXTRACTED).svg">vectors</a></sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/17XXLfXemOhF7hAP6ljXSxFvQhl6VXv9q/view" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=17XXLfXemOhF7hAP6ljXSxFvQhl6VXv9q" width="240" alt="1975 - M457A - DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC.png"></a><br><sub>1975|8 · DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKSVZvbXVEMENXM3M/view?resourcekey=0-Ciu3kUvG5C_St46m5PLVSg" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKSVZvbXVEMENXM3M&resourcekey=0-Ciu3kUvG5C_St46m5PLVSg" width="240" alt="1975 - M457A - 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT.jpg"></a><br><sub>1975|8 · 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT · <a href="SCHEMATICS/1975%20-%20M457A%20-%205-106-06-002%20-%20PRE-MIXER%20MASTER%20MODUE%20ECALE%20LAYOUT%20(EXTRACTED).svg">vectors</a></sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/17XXLfXemOhF7hAP6ljXSxFvQhl6VXv9q/view" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=17XXLfXemOhF7hAP6ljXSxFvQhl6VXv9q" width="240" alt="1975 - M457A - DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC.png"></a><br><sub>1975|8 · DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC · <a href="SCHEMATICS/1975%20-%20M457A%20-%20DOC%20-%20457-02-002%20-%20PRE-MIXER%20MASTER%20MODULE%20SCHEMATIC%20(EXTRACTED).svg">vectors</a></sub></td></tr>
 </table>
 
 ## Pinouts
@@ -106,10 +106,16 @@ _KiCad: a schematic (`.kicad_sch`) traced from each electrical drawing, the modu
 - [1975 - M457A - 457-01-002 - PRE- MIXER MASTER MODULE.kicad_sch](KICAD/1975%20-%20M457A%20-%20457-01-002%20-%20PRE-%20MIXER%20MASTER%20MODULE.kicad_sch)
 - [1975 - M457A - 457-02-002 - NOIES RIO USE.kicad_sch](KICAD/1975%20-%20M457A%20-%20457-02-002%20-%20NOIES%20RIO%20USE.kicad_sch)
 - [1975 - M457A - 5-101-02-003 - DUAL BOOSTER AMPLIFIER.kicad_sch](KICAD/1975%20-%20M457A%20-%205-101-02-003%20-%20DUAL%20BOOSTER%20AMPLIFIER.kicad_sch)
+- [1975 - M457A - DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC.kicad_sch](KICAD/1975%20-%20M457A%20-%20DOC%20-%20457-02-002%20-%20PRE-MIXER%20MASTER%20MODULE%20SCHEMATIC.kicad_sch)
 - [1975 - M457A - Pre Mixer Master Module p16.kicad_sch](KICAD/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p16.kicad_sch)
 - [1975 - M457A - Pre Mixer Master Module p19.kicad_sch](KICAD/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p19.kicad_sch)
 - [1977 - M457A - Pre Mixer Master Module p19.kicad_sch](KICAD/1977%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p19.kicad_sch)
 - [M457A.kicad_sym](KICAD/M457A.kicad_sym)
+- [index.html](KICAD/index.html)
+
+## Software
+
+- [index.html](SOFTWARE/index.html)
 
 ---
 Archive: Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
