@@ -30,7 +30,7 @@ Wiki page: [Documents](../../../../PAGES/Documents.md)
 - **Title block:** (151, 18)–(377, 67) mm: USED ON · MATL_ · ISS. MOD: CKD · WBS · WARD-BECK · 31431 Xk · DRN_ · DM · M457A · DATE MAR · 75 PRE-MIXER · FINISH · CKD · Rell · SCHEMATIC · SCALE · 457-02-002 · TOLS
 - **Wiring (first pass):** 115 connected wire groups from 492 runs; labelled ends: 255 mm → dHce; 205 mm → PRE-MIXER, SCHEMATIC, 457-02-002, TOLS; 169 mm → E8; 113 mm → Riotg, IHoe, tI8v, 28; 112 mm → R99g, ISk, IHor, +I8v
 
-Every curve, box, word and wire group: [1975 - M457A - DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC (traced).json](../SCHEMATICS/1975%20-%20M457A%20-%20DOC%20-%20457-02-002%20-%20PRE-MIXER%20MASTER%20MODULE%20SCHEMATIC%20(traced).json) (the CAD file: `1975 - M457A - DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC (traced).json](../SCHEMATICS/1975%20-%20M457A%20-%20DOC%20-%20457-02-002%20-%20PRE-MIXER%20MASTER%20MODULE%20SCHEMATIC%20%28traced%29.json) (the CAD file: `1975 - M457A - DOC - 457-02-002 - PRE-MIXER MASTER MODULE SCHEMATIC (traced).dxf`).
 
 ## Full text
 

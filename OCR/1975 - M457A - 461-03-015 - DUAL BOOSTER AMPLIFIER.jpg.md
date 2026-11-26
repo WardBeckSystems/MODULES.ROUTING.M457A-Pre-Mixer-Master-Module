@@ -26,7 +26,7 @@ Wiki page: [M457A](../../../../PAGES/M457A.md)
 - **Words (OCR):** 125 in 87 lines: @E7 · E8 0 0E3 · E4 0 · Ras 23_ · Rac -23 · R22 23 · R23 23 · R434k7 · R2o4k7 · R44 4k7 · R21 4k7 · R5O
 - **Title block:** (232, 7)–(368, 67) mm: WBS WARD-BECK BySTEMI LTD: · DRN: · DM · 5_I01B · DATE FEB 75 · DUAL BOOSTER AMPLIFIER · LAYOUT · SCALE
 
-Every curve, box, word and wire group: [1975 - M457A - 461-03-015 - DUAL BOOSTER AMPLIFIER (traced).json](../MECHANICAL/1975%20-%20M457A%20-%20461-03-015%20-%20DUAL%20BOOSTER%20AMPLIFIER%20(traced).json) (the CAD file: `1975 - M457A - 461-03-015 - DUAL BOOSTER AMPLIFIER (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - 461-03-015 - DUAL BOOSTER AMPLIFIER (traced).json](../MECHANICAL/1975%20-%20M457A%20-%20461-03-015%20-%20DUAL%20BOOSTER%20AMPLIFIER%20%28traced%29.json) (the CAD file: `1975 - M457A - 461-03-015 - DUAL BOOSTER AMPLIFIER (traced).dxf`).
 
 ## Full text
 

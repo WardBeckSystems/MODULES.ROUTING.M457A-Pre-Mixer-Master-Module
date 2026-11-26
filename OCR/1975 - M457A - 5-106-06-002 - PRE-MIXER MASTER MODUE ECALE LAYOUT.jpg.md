@@ -22,7 +22,7 @@ Wiki page: [M457A](../../../../PAGES/M457A.md)
 - **Words (OCR):** 103 in 83 lines: Ris JeK · Swio QeT · R3b-IEK · Eio · Swg · 06 · E5 · Q0 · Pine Pin 6 · Swio · Swg · FI_
 - **Title block:** (174, 8)–(344, 54) mm: @SSMOD [cKD: · USED ON · MatL. · e265 · WBS · DRC · DM · FINISH · CKD · RZ · Ec
 
-Every curve, box, word and wire group: [1975 - M457A - 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT (traced).json](../SCHEMATICS/1975%20-%20M457A%20-%205-106-06-002%20-%20PRE-MIXER%20MASTER%20MODUE%20ECALE%20LAYOUT%20(traced).json) (the CAD file: `1975 - M457A - 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT (traced).json](../SCHEMATICS/1975%20-%20M457A%20-%205-106-06-002%20-%20PRE-MIXER%20MASTER%20MODUE%20ECALE%20LAYOUT%20%28traced%29.json) (the CAD file: `1975 - M457A - 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT (traced).dxf`).
 
 ## Full text
 

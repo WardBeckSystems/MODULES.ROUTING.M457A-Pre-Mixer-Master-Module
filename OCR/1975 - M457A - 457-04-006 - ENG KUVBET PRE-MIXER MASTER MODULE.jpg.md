@@ -21,7 +21,7 @@ Wiki page: [M457A](../../../../PAGES/M457A.md)
 - **Words (OCR):** 60 in 46 lines: WBS · M457A · Channe · MASTER LEVEL control · Adjusts · leve · channe · sultch Sh9: · When · outpu · the channe · MASTER
 - **Title block:** (144, 0)–(336, 317) mm: WBS · M457A · Channe · MASTER LEVEL control · Adjusts · leve · channe · outpu · MASTER · Char · nne · djusts leve · HASTER LEVEL control · RIO: · output. · channe · MASTER · EXT · 9/77 · REDRAWN · MSS
 
-Every curve, box, word and wire group: [1975 - M457A - 457-04-006 - ENG KUVBET PRE-MIXER MASTER MODULE (traced).json](../MECHANICAL/1975%20-%20M457A%20-%20457-04-006%20-%20ENG%20KUVBET%20PRE-MIXER%20MASTER%20MODULE%20(traced).json) (the CAD file: `1975 - M457A - 457-04-006 - ENG KUVBET PRE-MIXER MASTER MODULE (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - 457-04-006 - ENG KUVBET PRE-MIXER MASTER MODULE (traced).json](../MECHANICAL/1975%20-%20M457A%20-%20457-04-006%20-%20ENG%20KUVBET%20PRE-MIXER%20MASTER%20MODULE%20%28traced%29.json) (the CAD file: `1975 - M457A - 457-04-006 - ENG KUVBET PRE-MIXER MASTER MODULE (traced).dxf`).
 
 ## Full text
 

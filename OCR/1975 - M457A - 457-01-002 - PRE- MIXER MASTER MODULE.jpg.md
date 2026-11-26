@@ -23,7 +23,7 @@ Wiki page: [M457A](../../../../PAGES/M457A.md)
 - **Title block:** (274, 1)–(432, 81) mm: 10/77 · REDRAWN · (ISSUE |DATE · REVISION · APP · WES WARD-BECK SYSTEMS · DRN DB · M45ZA · ENG · RKB · PRE - MIXER MASTER · MODULE · CKD · FUNCTIONAL · DIAGRAM · APP · SCALE · ISSUE · 457 - 01 - 002
 - **Wiring (first pass):** 71 connected wire groups from 110 runs; labelled ends: 96 mm → BST; 74 mm → BST; 52 mm → SUMMING]INPUT; 52 mm → SUMMING]INPUT; 50 mm → LEVE, (OdB), 5-101
 
-Every curve, box, word and wire group: [1975 - M457A - 457-01-002 - PRE- MIXER MASTER MODULE (traced).json](../SCHEMATICS/1975%20-%20M457A%20-%20457-01-002%20-%20PRE-%20MIXER%20MASTER%20MODULE%20(traced).json) (the CAD file: `1975 - M457A - 457-01-002 - PRE- MIXER MASTER MODULE (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - 457-01-002 - PRE- MIXER MASTER MODULE (traced).json](../SCHEMATICS/1975%20-%20M457A%20-%20457-01-002%20-%20PRE-%20MIXER%20MASTER%20MODULE%20%28traced%29.json) (the CAD file: `1975 - M457A - 457-01-002 - PRE- MIXER MASTER MODULE (traced).dxf`).
 
 ## Full text
 

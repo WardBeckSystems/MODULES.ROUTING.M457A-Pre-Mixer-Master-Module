@@ -27,7 +27,7 @@ Wiki page: [M457A](../../../../PAGES/M457A.md)
 - **Outlines:** line 27 rings, 436 straight (3,181 mm) / 47 curved (73.6 mm); text 163 rings, 2,027 straight (2,637 mm) / 454 curved (737 mm)
 - **Words (OCR):** 14 in 7 lines: WAAD-BECK SYSTEMS LTD_ · WES 841 PROGRESS AVENUE, SCARBOROUGH; ONTARIO M1H 2x4 · TELEX: 0B-23489 · TELEPHONE; 416/438-8550 · M457A · PRE-MIXER MASTER MODULE · DESIGN AND MANUFACTURE OF PAOFESSIONAL AUDIO EOUIPMENT
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p1 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p1%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p1 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p1 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p1%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p1 (traced).dxf`).
 
 ### Page 2
 
@@ -37,7 +37,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Words (OCR):** 63 in 41 lines: WAAD-BECK By8Tems LTD_ · IABLE QF · CONIENIS · M45ZA PRE-MLXER · MASTER_MODULE · SECIION · PAGE · Warranty · Technica] Data · T-1 · circuit Description · 2-1
 - **Title block:** (21, 43)–(281, 423) mm: WAAD-BECK By8Tems LTD_ · IABLE QF · CONIENIS · M45ZA PRE-MLXER · MASTER_MODULE · SECIION · PAGE · Warranty · Technica] Data · T-1 · circuit Description · 2-1 · Parts List · 3-1 to · 3-3 · Appendix · 5
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p2 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p2%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p2 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p2 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p2%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p2 (traced).dxf`).
 
 ### Page 3
 
@@ -47,7 +47,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Dots (junctions):** 1
 - **Words (OCR):** 128 in 77 lines: WARD-BECK SybTems LTD · IECHNICAL · DATA · M457a PRE-MIXER · MASTER MODULE · Gain: · 18 · dB , · dB · Frequency Response: · +0 .25 dB from 30 Hz to · 20 kHz
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p3 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p3%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p3 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p3 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p3%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p3 (traced).dxf`).
 
 ### Page 4
 
@@ -57,7 +57,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Circles and arcs:** 1 circles, 0 arcs; largest r 1.8 @ (218.0, 202.7)
 - **Words (OCR):** 166 in 86 lines: WAAD-BECK Bybtems LTD; · CIRCULI DESCRIPTION · M45ZA PRE-MIXER · MASTER MODULE · The · M457a is · dua1 · channe 1 module · (channels · and · both · channels being identical and
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p4 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p4%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p4 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p4 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p4%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p4 (traced).dxf`).
 
 ### Page 5
 
@@ -68,7 +68,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Words (OCR):** 103 in 92 lines: WAAO-BECK Bybtems LTD · PARIS LISI · M45ZA PRE-MIXER · MASTER MODULE · PART · DESCRIPTION · MFG · MFG PART NUMBER · C1 · Capacitor · 22  uF/25 · Siemens
 - **Title block:** (22, 119)–(252, 422) mm: WAAO-BECK Bybtems LTD · PARIS LISI · M45ZA PRE-MIXER · MASTER MODULE · PART · DESCRIPTION · MFG · C1 · Capacitor · 22  uF/25 · Siemens · C2 · c3 · 100 · uF/25 Philips · 426ETF100 · C4 · C5 to · C44 · 
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p5 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p5%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p5 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p5 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p5%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p5 (traced).dxf`).
 
 ### Page 6
 
@@ -78,7 +78,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Words (OCR):** 91 in 70 lines: WAAD-BECK Bystems LTD · PARIS LIST · M45ZA · PRE-MIXER MASTER_MODULE · PART · DESCRIPTION · MFG · MFG PART · NUMBER · R37 to · R94 · De lete
 - **Title block:** (22, 53)–(248, 423) mm: WAAD-BECK Bystems LTD · PARIS LIST · M45ZA · PRE-MIXER MASTER_MODULE · PART · DESCRIPTION · MFG · MFG PART · R37 to · R94 · De lete · R95 · Resistor Yw · 4k7 · Philips · R96 · 4k7 · R97 · 620 · R98 · 
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p6 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p6%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p6 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p6 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p6%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p6 (traced).dxf`).
 
 ### Page 7
 
@@ -87,7 +87,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Outlines:** line 36 rings, 893 straight (3,734 mm) / 101 curved (154 mm); text 248 rings, 2,196 straight (2,623 mm) / 589 curved (919 mm)
 - **Words (OCR):** 36 in 28 lines: WARD-BECK Bybtemb LTD · PARTS LisT · M457A PRE-MIXER MASTER · MODULE · CONTROL KNOBS, · CAPS AND · BUIIONS · USED ON · DESCRIPTION · MFG · MFG · PART
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p7 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p7%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p7 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p7 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p7%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p7 (traced).dxf`).
 
 ### Page 8
 
@@ -96,7 +96,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Outlines:** line 28 rings, 391 straight (2,995 mm) / 28 curved (43.8 mm); text 55 rings, 542 straight (683 mm) / 113 curved (177 mm)
 - **Words (OCR):** 6 in 3 lines: WAAD-BECK Eybtemb LTD_ · 5-101 AMPLIFIER SERIES · 5 - 101
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p8 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p8%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p8 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p8 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p8%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p8 (traced).dxf`).
 
 ### Page 9
 
@@ -106,7 +106,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Words (OCR):** 147 in 78 lines: WAAD-BECK systems · LTD · DESCRIPTION · 5-10] AMPLAFJERSERIES · The 5-101 series 0 f · amp]i fiers are · utilized · plug-in uwits · within certain Ward-Beck · Systems 450 and · 460 · series
 - **Title block:** (19, 303)–(172, 423) mm: WAAD-BECK systems · LTD · DESCRIPTION · 5-10] AMPLAFJERSERIES · The 5-101 series 0 f · amp]i fiers are · within certain Ward-Beck · Systems 450 and · There are · two · separate amp] ifiers per
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p9 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p9%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p9 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p9 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p9%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p9 (traced).dxf`).
 
 ### Page 10
 
@@ -116,7 +116,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Dots (junctions):** 1
 - **Words (OCR):** 141 in 72 lines: WAAD-BECK Sybtems LTD; · DESCRLPILON · 5-101 · AMPLIFIER_SERIES · The operation 0 f both · amplifier sections · identica ) · Only · one · section will be · described · Each section consists
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p10 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p10%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p10 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p10 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p10%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p10 (traced).dxf`).
 
 ### Page 11
 
@@ -126,7 +126,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Closed boxes:** 12
 - **Words (OCR):** 79 in 73 lines: WAAD-BECK SYSTEms LTD_ · PARIS LIST · 5-101B DUAL · BOOSTER_AMPLIFIER · MFG · MEG PART · NUMBER · PARI · DESCRIPIION · T3900336M0 10AS · Capacitor · 33 uF/10
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p11 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p11%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p11 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p11 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p11%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p11 (traced).dxf`).
 
 ### Page 12
 
@@ -136,7 +136,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Closed boxes:** 10
 - **Words (OCR):** 84 in 80 lines: WAAD-BECK SYSTEMS LTD_ · PARTS LIST · 5-1018 DUAL · BOOSTER_AMPLIFLER · MFG PARI · NUMBER · PART · DESCRLPIION · MFG · RI · Res istor &W 47k · Philips
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p12 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p12%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p12 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p12 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p12%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p12 (traced).dxf`).
 
 ### Page 13
 
@@ -146,7 +146,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Closed boxes:** 2
 - **Words (OCR):** 78 in 67 lines: WAAO-BECK SYSTEms LTD_ · PARIS_LISI · 5-1018 · DUAL BOOSTER · AMPLIFIER · PARI · DESCRLPILON · MFG · MFG PARI_NUMBER · R36 · Resistor Yw · T5k
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p13 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p13%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p13 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p13 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p13%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p13 (traced).dxf`).
 
 ### Page 14
 
@@ -157,7 +157,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Words (OCR):** 59 in 41 lines: WBS · M457A · Channe · HA STER LEVEL contro · djusts Ieve of channe · input  SELECTOR switch S19: Khen · output · SPr ssed the · MASTER · connected · feed se lected_ · feed_ When eased; the
 - **Title block:** (144, 0)–(336, 317) mm: WBS · M457A · Channe · HA STER LEVEL contro · djusts Ieve of channe · output · MASTER · Channe · djusts Teve · MASTER LEVEL · RI0: · channe · tput. · MASTER · EXT · 9/77 · REDRAWN · ISSUE DATE · RE VI
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p14 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p14%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p14 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p14 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p14%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p14 (traced).dxf`).
 
 ### Page 15
 
@@ -168,7 +168,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Words (OCR):** 37 in 33 lines: SUMMING INPUT · LEVEL · BST · 5-101 · EXTERNAL INPUT · (OdB) · 710 dBm · OUTPUTS · +8 dBm · SUMMING}INPUT · BST · -101
 - **Title block:** (275, 1)–(432, 81) mm: REDRAWN · 10/77 · (ISSUE DATE · REVISION · APP · WBS · WARD-BECK SYSTEMS · DRN DB · M45ZA · ENG_ RKB · PRE - MIXER · MASTER MODULE · CKD · FUNCTIONAL DIAGRAM · APP · SCALE · ISSUE · 457 - 01 - 002
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p15 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p15%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p15 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p15 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p15%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p15 (traced).dxf`).
 
 ### Page 16
 
@@ -182,7 +182,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Title block:** (136, 5)–(382, 59) mm: SS MOD:I CKD · USED ON · MATL_ · WBS WARD-BeCK · 3/3143 · DRN · DM · M45ZA · FIMISH · DATE MAR75 PRE-MIXER · CKD. · Rell · SCALE · SCHEMATIC
 - **Wiring (first pass):** 116 connected wire groups from 445 runs; labelled ends: 184 mm → E4; 148 mm → iBv, z8, C51, 150/6; 124 mm → NOTES, E8; 118 mm → R99, ISk", +iI8v, 26; 110 mm → 22/25, C3, 204, 04
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p16 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p16%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p16 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p16 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p16%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p16 (traced).dxf`).
 
 ### Page 17
 
@@ -194,7 +194,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Words (OCR):** 100 in 84 lines: Ris Eek · 0 ~Rss EEk · Swio · R3b EEK · Eio · Swg · 06 · E5 · Q9 · E7 · Swio · PInF
 - **Title block:** (290, 2)–(390, 49) mm: WBS WARD-DECK · DM · M4S7A · PRe-Mixer MASTER MODULe · cKD · IScALE · LAYOUT · TOLS · 5-106 - 06-002
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p17 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p17%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p17 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p17 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p17%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p17 (traced).dxf`).
 
 ### Page 18
 
@@ -206,7 +206,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Dots (junctions):** 1
 - **Words (OCR):** 70 in 47 lines: Ic A|1 IC · EXT B IN B | 2 EXT B |N · IC · EXT A IN · D/4 EXT A |N · iC · Ic · B MiX In · F|6 B MIX |N · NC · NC · MIX IN
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p18 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p18%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p18 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p18 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p18%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p18 (traced).dxf`).
 
 ### Page 19
 
@@ -220,7 +220,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Title block:** (341, 1)–(409, 27) mm: WBS · WAAD-BeCk byateMB LTD_ · DM · 5-1018 · DATLJAN · CKD Eul · DUAL BOOSTER · SCALE · SCHEMATIC · TOLS · LB 5-101-02 003
 - **Wiring (first pass):** 67 connected wire groups from 535 runs; labelled ends: 334 mm → DATLJAN, CKD; 103 mm → 837, CP7, R4i, CPB; 74 mm → I81 R32, 7Sk; 74 mm → ?52, I8k, 75k; 68 mm → +8v i8k
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p19 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p19%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p19 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p19 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p19%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p19 (traced).dxf`).
 
 ### Page 20
 
@@ -232,7 +232,7 @@ Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p
 - **Words (OCR):** 120 in 87 lines: @EI 0E7 · E8 0 · 0E3 · E4 0 · Ras 23 · ~Rag-23 · R22 23 · ~R23 23 · R4g4k7 · R444k7 · R2o4k7 · R21 4k7
 - **Title block:** (232, 7)–(368, 67) mm: WBS WARD-BECK · DRN: · DM · 5_I01B · DATE FEB 75 · DUAL BOOSTER AMPLIFIER · CKDSe · LAYOUT · SCALE
 
-Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p20 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p20%20(traced).json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p20 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - Pre Mixer Master Module p20 (traced).json](../MANUALS/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p20%20%28traced%29.json) (the CAD file: `1975 - M457A - Pre Mixer Master Module p20 (traced).dxf`).
 
 ## Full text
 

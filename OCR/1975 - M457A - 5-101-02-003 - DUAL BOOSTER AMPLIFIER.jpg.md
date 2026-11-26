@@ -27,7 +27,7 @@ Wiki page: [M457A](../../../../PAGES/M457A.md)
 - **Title block:** (342, 5)–(409, 28) mm: WBS WARD-BeCK · DM · MN · 5-10IB · DATE · CKD · DUAL BOOSTER MPLIFIER · SCHEMATIC · SCALR
 - **Wiring (first pass):** 69 connected wire groups from 558 runs; labelled ends: 338 mm → WBS, DATE, CKD; 69 mm → R14, ISk, Pn3569, CR3; 67 mm → R54, ISk, 18v R32, 75k; 59 mm → Ci5, 22/25, E10, coM; 57 mm → R52, ISk, 75k
 
-Every curve, box, word and wire group: [1975 - M457A - 5-101-02-003 - DUAL BOOSTER AMPLIFIER (traced).json](../SCHEMATICS/1975%20-%20M457A%20-%205-101-02-003%20-%20DUAL%20BOOSTER%20AMPLIFIER%20(traced).json) (the CAD file: `1975 - M457A - 5-101-02-003 - DUAL BOOSTER AMPLIFIER (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - 5-101-02-003 - DUAL BOOSTER AMPLIFIER (traced).json](../SCHEMATICS/1975%20-%20M457A%20-%205-101-02-003%20-%20DUAL%20BOOSTER%20AMPLIFIER%20%28traced%29.json) (the CAD file: `1975 - M457A - 5-101-02-003 - DUAL BOOSTER AMPLIFIER (traced).dxf`).
 
 ## Full text
 

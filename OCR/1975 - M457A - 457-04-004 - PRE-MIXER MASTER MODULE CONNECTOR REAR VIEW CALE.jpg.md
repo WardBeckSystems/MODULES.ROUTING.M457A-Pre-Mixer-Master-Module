@@ -19,7 +19,7 @@ Wiki page: [M457A](../../../../PAGES/M457A.md)
 - **Circles and arcs:** 1 circles, 0 arcs; largest r 2.4 @ (29.5, 75.3)
 - **Closed boxes:** 85
 
-Every curve, box, word and wire group: [1975 - M457A - 457-04-004 - PRE-MIXER MASTER MODULE CONNECTOR REAR VIEW CALE (traced).json](../PINOUTS/1975%20-%20M457A%20-%20457-04-004%20-%20PRE-MIXER%20MASTER%20MODULE%20CONNECTOR%20REAR%20VIEW%20CALE%20(traced).json) (the CAD file: `1975 - M457A - 457-04-004 - PRE-MIXER MASTER MODULE CONNECTOR REAR VIEW CALE (traced).dxf`).
+Every curve, box, word and wire group: [1975 - M457A - 457-04-004 - PRE-MIXER MASTER MODULE CONNECTOR REAR VIEW CALE (traced).json](../PINOUTS/1975%20-%20M457A%20-%20457-04-004%20-%20PRE-MIXER%20MASTER%20MODULE%20CONNECTOR%20REAR%20VIEW%20CALE%20%28traced%29.json) (the CAD file: `1975 - M457A - 457-04-004 - PRE-MIXER MASTER MODULE CONNECTOR REAR VIEW CALE (traced).dxf`).
 
 ## Full text
 
