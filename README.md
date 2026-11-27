@@ -70,50 +70,54 @@ Not on Google Drive yet: `M457A - RTO-144 Connections.pdf`
 
 ## RTO-144 pinout
 
-22 contacts. Every contact, with where it was read: [`RTO.json`](RTO.json).
+Read from 1 pinout picture (each its own `.pinout.json` beside it). Every contact, with where it was read: [`RTO.json`](RTO.json). How a picture becomes this table: [the pinout decision tree](https://github.com/WardBeckSystems/WBSps.ca/blob/main/2026/Engineering/PINOUTS.md).
 
-| Pin | Signal | Kind | Pair | Confidence |
+| Pin | Signal | Kind | Port | Confidence |
 |---|---|---|---|---|
-| 1 | IC | nc |  | medium |
-| 2 | EXT B IN | in |  | medium |
-| 3 | IC | nc |  | medium |
-| 5 | IC | nc |  | medium |
-| 6 | B MIX IN | in |  | medium |
-| 7 | NC | nc |  | medium |
-| 9 | NC | nc |  | medium |
-| 10 | IC | nc |  | medium |
-| 11 | IC | nc |  | medium |
-| 12 | IC | nc |  | medium |
-| 13 | NC | nc |  | medium |
-| 14 | NC | nc |  | medium |
-| 15 | NC | nc |  | medium |
-| 16 | MIX B OUT | out |  | medium |
-| 17 | MIX A OUT | out |  | medium |
-| 18 | NC | nc |  | medium |
-| 19 | 25V | other |  | medium |
-| 20 | COM | ground |  | medium |
-| 21 | +25V | power |  | medium |
-| 22 | CHASSIS | ground |  | medium |
-| A | IC | nc |  | medium |
-| C | IC | nc |  | medium |
-| E | IC | nc |  | medium |
-| F | B MIX IN | in |  | medium |
-| H | NC | nc |  | medium |
-| J | A MIX IN | in |  | medium |
-| K | NC | nc |  | medium |
-| L | IC | nc |  | medium |
-| M | IC | nc |  | medium |
-| N | IC | nc |  | medium |
-| P | NC | nc |  | medium |
-| R | NC | nc |  | medium |
-| S | NC | nc |  | medium |
-| T | MIX B OUT | out |  | medium |
-| U | MIX A OUT | out |  | medium |
-| V | NC | nc |  | medium |
-| W | NC | nc |  | medium |
-| X | NC | nc |  | medium |
-| Y | NC | nc |  | medium |
-| Z | NC | nc |  | medium |
+| 1 | IC (INTERNALLY CONNECTED) | other |  | high |
+| 2 | EXT B IN | in | EXT B IN | high |
+| 3 | IC (INTERNALLY CONNECTED) | other |  | high |
+| 4 | EXT A IN | in | EXT A IN | high |
+| 5 | IC (INTERNALLY CONNECTED) | other |  | high |
+| 6 | B MIX IN | bus | B MIX IN | high |
+| 7 | N/C | nc |  | high |
+| 8 | A MIX IN | bus | A MIX IN | high |
+| 9 | N/C | nc |  | high |
+| 10 | IC (INTERNALLY CONNECTED) | other |  | high |
+| 11 | IC (INTERNALLY CONNECTED) | other |  | high |
+| 12 | IC (INTERNALLY CONNECTED) | other |  | high |
+| 13 | N/C | nc |  | high |
+| 14 | N/C | nc |  | high |
+| 15 | N/C | nc |  | high |
+| 16 | MIX B OUT | out | MIX B OUT | high |
+| 17 | MIX A OUT | out | MIX A OUT | high |
+| 18 | N/C | nc |  | high |
+| 19 | -25 V | power |  | high |
+| 20 | COM | ground |  | high |
+| 21 | +25 V | power |  | high |
+| 22 | CHASSIS | ground |  | high |
+| A | IC (INTERNALLY CONNECTED) | other |  | high |
+| B | EXT B IN | in | EXT B IN | high |
+| C | IC (INTERNALLY CONNECTED) | other |  | high |
+| D | EXT A IN | in | EXT A IN | high |
+| E | IC (INTERNALLY CONNECTED) | other |  | high |
+| F | B MIX IN | bus | B MIX IN | high |
+| H | N/C | nc |  | high |
+| J | A MIX IN | bus | A MIX IN | high |
+| K | N/C | nc |  | high |
+| L | IC (INTERNALLY CONNECTED) | other |  | high |
+| M | IC (INTERNALLY CONNECTED) | other |  | high |
+| N | IC (INTERNALLY CONNECTED) | other |  | high |
+| P | N/C | nc |  | high |
+| R | N/C | nc |  | high |
+| S | N/C | nc |  | high |
+| T | MIX B OUT | out | MIX B OUT | high |
+| U | MIX A OUT | out | MIX A OUT | high |
+| V | N/C | nc |  | high |
+| W | N/C | nc |  | high |
+| X | N/C | nc |  | high |
+| Y | N/C | nc |  | high |
+| Z | N/C | nc |  | high |
 
 ## Manuals and documents
 
