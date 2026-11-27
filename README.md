@@ -1,4 +1,4 @@
-# M457A · Routing
+# M457A Pre-Mixer Master Module · Routing
 
 Ward-Beck Systems M457A, 1975|8. Wiki page: [M457A on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M457A.html)
 
@@ -6,7 +6,7 @@ Ward-Beck Systems M457A, 1975|8. Wiki page: [M457A on WBSps.ca](https://wardbeck
 |---|---|---|
 | [SCHEMATICS/](SCHEMATICS/) | electrical drawings: schematics, functional diagrams, component layouts, wiring | 21 |
 | [MECHANICAL/](MECHANICAL/) | front panels, cover plates, metalwork, assemblies; the front panel as vectors | 10 |
-| [PINOUTS/](PINOUTS/) | the RTO-144 connector: connection sheets, connector layouts, rear views | 10 |
+| [PINOUTS/](PINOUTS/) | the RTO-144 connector: connection sheets, connector layouts, rear views | 11 |
 | [MANUALS/](MANUALS/) | manuals, manual pages, price lists, brochures, documents | 136 |
 | [PHOTOS/](PHOTOS/) | photographs of the module | 1 |
 | [SOFTWARE/](SOFTWARE/) | program listings, firmware, the plugin | 1 |
