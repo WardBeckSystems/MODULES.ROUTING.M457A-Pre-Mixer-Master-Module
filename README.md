@@ -13,6 +13,34 @@ Ward-Beck Systems M457A, 1975|8. Wiki page: [M457A on WBSps.ca](https://wardbeck
 | [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 9 |
 | [OCR/](OCR/) | the note of every file: date, origin, title block, OCR text | 23 |
 
+<!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
+
+**On the WBSps forum (2006|39 - 2014|47):** [3 topics](FORUM.md): what owners and technicians said about it.
+
+## Circuit description
+
+From [1977 - M457A - Pre Mixer Master Module.pdf](MANUALS/1977%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module.pdf) pages 4-5 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
+
+<details><summary>Read it</summary>
+
+**H4 57 A PREHIXER HASTER MODULE**
+
+The H4 57A is a dual channel e eevte [che nn el s ' A' and ' 8 '), both channels bef ng I dent f cal lind de s t qned to each accept either a currents o urce orfg i nlltf ng fr OIl a nuebe rof 1445 7: ~:;~~~e r I&amp;odule s o r 1I slgnill1 frO Ila next er nal 600 oh.. blllanced
+
+The channel ' A' MIX o r currents ourc e input enters the llodu lea t pins 8/J. The 600 oh ll EXTERNAL input Is connected t o pfn s 4 / 0. The latter p re u n t s abrIdging load of JOt oh ll to the source. Swftch SW10 allows source selection between the Mil and the EXTERNAL f ne ut.
+
+The output side of SW10 Is followed by a SUlllllfng a llpllf1er consisting of l7 and l8. l8 feeds the s f gu l vfa CS4 to the channel ' A' MASTER LEVEL control RIO, followed fn turn by the 5-101 8 DUlll Booster Allp llffe r.
+
+The channel 'A ' output appears at pfns 17 /U of the lIodu1e edge connector.
+
+Ass ho wn on the Sche llat i c Diagram, the channel '8' signal Isp rocessed Ina si.. 11 ar llan ner.
+
+Power supply dec ou p l fn g fort he 1I0 d ul e isp r o vI de d by CRI, CR2, Rll, R12 a ndC Ito C4.
+
+</details>
+
+<!-- /module data -->
+
 ## Mechanical
 
 _Mechanical drawings: front panels, cover plates, metalwork and hardware (-03- drawings), AutoCAD files, each with its `(EXTRACTED).svg` vectors; `<module> - front panel.svg` is the front panel as vectors._

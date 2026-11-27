@@ -1,0 +1,25 @@
+{
+ "module": "M457A",
+ "source": {
+  "file": "MANUALS/1977 - M457A - Pre Mixer Master Module.pdf",
+  "pages": [
+   4,
+   5
+  ]
+ },
+ "ocr_quality": 0.73,
+ "read": "OCR of the manual's circuit description; check against the pages",
+ "sections": [
+  {
+   "heading": "H4 57 A PREHIXER HASTER MODULE",
+   "paragraphs": [
+    "The H4 57A is a dual channel e eevte [che nn el s ' A' and ' 8 '), both channels bef ng I dent f cal lind de s t qned to each accept either a currents o urce orfg i nlltf ng fr OIl a nuebe rof 1445 7: ~:;~~~e r I&odule s o r 1I slgnill1 frO Ila next er nal 600 oh.. blllanced",
+    "The channel ' A' MIX o r currents ourc e input enters the llodu lea t pins 8/J. The 600 oh ll EXTERNAL input Is connected t o pfn s 4 / 0. The latter p re u n t s abrIdging load of JOt oh ll to the source. Swftch SW10 allows source selection between the Mil and the EXTERNAL f ne ut.",
+    "The output side of SW10 Is followed by a SUlllllfng a llpllf1er consisting of l7 and l8. l8 feeds the s f gu l vfa CS4 to the channel ' A' MASTER LEVEL control RIO, followed fn turn by the 5-101 8 DUlll Booster Allp llffe r.",
+    "The channel 'A ' output appears at pfns 17 /U of the lIodu1e edge connector.",
+    "Ass ho wn on the Sche llat i c Diagram, the channel '8' signal Isp rocessed Ina si.. 11 ar llan ner.",
+    "Power supply dec ou p l fn g fort he 1I0 d ul e isp r o vI de d by CRI, CR2, Rll, R12 a ndC Ito C4."
+   ]
+  }
+ ]
+}
