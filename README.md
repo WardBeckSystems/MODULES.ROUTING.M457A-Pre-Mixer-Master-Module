@@ -4,13 +4,11 @@ Ward-Beck Systems M457A, 1975|8. Wiki page: [M457A on WBSps.ca](https://wardbeck
 
 | Folder | What is in it | Files |
 |---|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | electrical drawings: schematics, functional diagrams, component layouts, wiring | 21 |
-| [MECHANICAL/](MECHANICAL/) | front panels, cover plates, metalwork, assemblies; the front panel as vectors | 10 |
-| [PINOUTS/](PINOUTS/) | the RTO-144 connector: connection sheets, connector layouts, rear views | 11 |
-| [MANUALS/](MANUALS/) | manuals, manual pages, price lists, brochures, documents | 136 |
-| [PHOTOS/](PHOTOS/) | photographs of the module | 1 |
-| [SOFTWARE/](SOFTWARE/) | program listings, firmware, the plugin | 1 |
-| [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 9 |
+| [SCHEMATICS/](SCHEMATICS/) | electrical drawings: schematics, functional diagrams, component layouts, wiring | 20 |
+| [MECHANICAL/](MECHANICAL/) | front panels, cover plates, metalwork, assemblies; the front panel as vectors | 11 |
+| [PINOUTS/](PINOUTS/) | the RTO-144 connector: connection sheets, connector layouts, rear views | 10 |
+| [MANUALS/](MANUALS/) | manuals, manual pages, price lists, brochures, documents | 135 |
+| [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 8 |
 | [OCR/](OCR/) | the note of every file: date, origin, title block, OCR text | 23 |
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
@@ -74,8 +72,6 @@ _Pinouts: the RTO-144 edge connector (connection sheets, connector layouts and r
 <table>
 <tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKU1cxejQ2bFdNTE0/view?resourcekey=0-k3KAICzqekA6BhLr6f1Ipw" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKU1cxejQ2bFdNTE0&resourcekey=0-k3KAICzqekA6BhLr6f1Ipw" width="240" alt="1975 - M457A - 457-04-004 - PRE-MIXER MASTER MODULE CONNECTOR REAR VIEW CALE.jpg"></a><br><sub>1975|8 · 457-04-004 - PRE-MIXER MASTER MODULE CONNECTOR REAR VIEW CALE · <a href="PINOUTS/1975%20-%20M457A%20-%20457-04-004%20-%20PRE-MIXER%20MASTER%20MODULE%20CONNECTOR%20REAR%20VIEW%20CALE%20(EXTRACTED).svg">vectors</a></sub></td></tr>
 </table>
-
-Not on Google Drive yet: `M457A - RTO-144 Connections.pdf`
 
 ## RTO-144 pinout
 
@@ -152,7 +148,6 @@ _KiCad: a schematic (`.kicad_sch`) traced from each electrical drawing, the modu
 - [1975 - M457A - Pre Mixer Master Module p19.kicad_sch](KICAD/1975%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p19.kicad_sch)
 - [1977 - M457A - Pre Mixer Master Module p19.kicad_sch](KICAD/1977%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module%20p19.kicad_sch)
 - [M457A.kicad_sym](KICAD/M457A.kicad_sym)
-- [index.html](KICAD/index.html)
 
 ---
 Archive: Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
