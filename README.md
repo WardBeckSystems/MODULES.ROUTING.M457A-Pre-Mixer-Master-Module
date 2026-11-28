@@ -49,6 +49,15 @@ _Mechanical drawings: front panels, cover plates, metalwork and hardware (-03- d
 <tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKRHNoeXRlWXFlZWM/view?resourcekey=0-FLVY0Rb10y9WRqEexsU-kA" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKRHNoeXRlWXFlZWM&resourcekey=0-FLVY0Rb10y9WRqEexsU-kA" width="240" alt="1975 - M457A - 457-04-006 - ENG KUVBET PRE-MIXER MASTER MODULE.jpg"></a><br><sub>1975|8 · 457-04-006 - ENG KUVBET PRE-MIXER MASTER MODULE · <a href="MECHANICAL/1975%20-%20M457A%20-%20457-04-006%20-%20ENG%20KUVBET%20PRE-MIXER%20MASTER%20MODULE%20(EXTRACTED).svg">vectors</a></sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/0B0yR0b5T78SKSGs2Tm4xb3dJSkk/view?resourcekey=0-tUF4FJMA0iY8Wf0ZXggLrQ" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=0B0yR0b5T78SKSGs2Tm4xb3dJSkk&resourcekey=0-tUF4FJMA0iY8Wf0ZXggLrQ" width="240" alt="1975 - M457A - 461-03-015 - DUAL BOOSTER AMPLIFIER.jpg"></a><br><sub>1975|8 · 461-03-015 - DUAL BOOSTER AMPLIFIER · <a href="MECHANICAL/1975%20-%20M457A%20-%20461-03-015%20-%20DUAL%20BOOSTER%20AMPLIFIER%20(EXTRACTED).svg">vectors</a></sub></td></tr>
 </table>
 
+## 3-D model
+
+[`MECHANICAL/M457A.stl`](MECHANICAL/M457A.stl) (GitHub turns it in 3-D) · [view, change and generate it on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/2026/stl.html?m=M457A)
+
+- **Size:** 55.92 × 209.85 mm panel, 165 mm deep, 3.2 mm plate (the drawing sheet, taken as drawn 1:1)
+- **From the drawing:** 6 holes and cut-outs, 0 knobs (front panel: `MECHANICAL/M457A - front panel.svg`)
+- the drawn panel is 0.21 wide to high, the size 0.27: placed by its height
+- Made by `tools/module_models.py` (→ `MECHANICAL/M457A.model.json`) and `tools/stl/make_stl.mjs` in [WBSps.ca](https://github.com/WardBeckSystems/WBSps.ca); the site makes the same STL from the same JSON.
+
 ## Schematics
 
 _Electrical drawings: schematics (-02-), functional diagrams (-01-), component layouts (-06-), wiring (-09-), PCB files (.pcb .dsn), and beside each scan its `(EXTRACTED).svg`: the vectors traced from it._
