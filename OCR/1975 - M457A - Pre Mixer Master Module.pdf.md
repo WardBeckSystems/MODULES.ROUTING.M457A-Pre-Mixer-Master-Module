@@ -1,5 +1,5 @@
 # 1975 - M457A - Pre Mixer Master Module.pdf
-Wiki page: [M457A](../../../../PAGES/M457A.md)
+Wiki page: [M457A](../)
 
 
 - **Year:** 1975 (found in this file: "DATE FEB 75")

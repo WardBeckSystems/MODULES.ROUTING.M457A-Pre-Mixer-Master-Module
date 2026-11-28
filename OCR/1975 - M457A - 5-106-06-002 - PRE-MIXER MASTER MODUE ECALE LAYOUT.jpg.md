@@ -1,5 +1,5 @@
 # 1975 - M457A - 5-106-06-002 - PRE-MIXER MASTER MODUE ECALE LAYOUT.jpg
-Wiki page: [M457A](../../../../PAGES/M457A.md)
+Wiki page: [M457A](../)
 
 
 - **Year:** 1975 (module estimate (labelled))

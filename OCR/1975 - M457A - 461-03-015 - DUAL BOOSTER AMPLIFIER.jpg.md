@@ -1,5 +1,5 @@
 # 1975 - M457A - 461-03-015 - DUAL BOOSTER AMPLIFIER.jpg
-Wiki page: [M457A](../../../../PAGES/M457A.md)
+Wiki page: [M457A](../)
 
 
 - **Year:** 1975 (found in this file: "DATE FEB 75")

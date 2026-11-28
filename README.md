@@ -1,6 +1,6 @@
 # M457A Pre-Mixer Master Module · Routing
 
-Ward-Beck Systems M457A, 1975|8. Wiki page: [M457A on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M457A.html)
+Ward-Beck Systems M457A, 1975|8. Wiki page: [M457A on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.ROUTING.M457A-Pre-Mixer-Master-Module/)
 
 | Folder | What is in it | Files |
 |---|---|---|
