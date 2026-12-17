@@ -15,6 +15,8 @@ Ward-Beck Systems M457A, 1975|8. Wiki page: [M457A on WBSps.ca](https://wardbeck
 
 **On the WBSps forum (2006|39 - 2014|47):** [3 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [10 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Circuit description
 
 From [1977 - M457A - Pre Mixer Master Module.pdf](MANUALS/1977%20-%20M457A%20-%20Pre%20Mixer%20Master%20Module.pdf) pages 4-5 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
